@@ -7,18 +7,25 @@ window.PORTFOLIO = {
     { id: "browse", number: "05", label: "Just Browsing", eyebrow: "The complete picture", image: "cover.webp" }
   ],
   recruiter: {
-    introduction: "Computer science student and software developer with experience across full-stack development, research, team leadership and applied AI. I’m interested in building reliable systems that solve practical problems.",
+    introduction: "Computer science student and software developer with experience across full-stack development, AI engineering, research and team leadership. I’m interested in building reliable systems that solve practical problems.",
     skills: ["Python", "JavaScript", "TypeScript", "C", "C++", "Assembly", "React", "Flask", "Django", "Node.js", "PostgreSQL", "MongoDB", "Docker", "AWS", "Git", "Linux"],
     experience: [
-      { date: "2024 - Present", role: "Junior Software Engineer", organisation: "Zetech Tech Hub", description: "Contributing to software and AI work, including student-performance analysis and applied recommendation concepts." },
-      { date: "2024 - Present", role: "Team Lead / Developer", organisation: "Space Scholars", description: "Collaborating with developers on hackathon-based solutions and translating problems into practical technical prototypes." },
-      { date: "2025", role: "Software Developer", organisation: "Skin Oasis SME", description: "Built and maintained web experiences to support client interaction and business sales." },
-      { date: "2024 - Present", role: "Research Assistant", organisation: "iTech Club, Zetech University", description: "Researching machine-learning and IoT applications for healthcare-focused use cases." }
+      { date: "2024 - 2025", role: "Junior Software Engineer", organisation: "Zetech Tech Hub", description: "Contributing to software and AI work, including student-performance analysis and applied recommendation concepts." },
+      { date: "2025", role: "Freelance Software Developer", organisation: "Egyptian Glow SME", description: "Built and maintained web applications to support client experiences as well as interaction to increase business sales." },
+      { date: "October 2025", role: "Team Lead / Developer", organisation: "Nasa Space Scholars", description: "Collaborating with developers on hackathon-based solutions and translating problems into practical technical prototypes." },
+      { date: "2025 - 2026", role: "Research Assistant", organisation: "iTech Club, Zetech University", description: "Researching machine-learning and IoT applications for healthcare-focused use cases." },
+      { date: "August 2025 - March 2026", role: "Python Developer", organisation: "Codveda Technologies", description: "Completed practical Python projects focused on attention to detail, implementation quality and dependable delivery." },
+      { date: "April 2026 - July 2026", role: "Full-Stack Software Engineer", organisation: "Tech for Non-Profits (TFN)", description: "Gained practical experience across full-stack development and collaborative delivery through interaction with colleagues and project teams." },
+      { date: "August 2026 - September 2026", role: "Robotics Trainer", organisation: "Creptie Schools", description: "Introduced young learners to robotics and shared practical knowledge of technology through structured instruction and hands-on activities." }
     ],
     education: [
-      { date: "2024 - 2028", title: "BSc Computer Science", organisation: "Zetech University", description: "Undergraduate study in computer science, software development and problem-solving." },
-      { date: "January - May 2024", title: "Certificate in Software Development", organisation: "Modcom Institute of Technology", description: "Practical training in full-stack application development." },
-      { date: "2020 - 2023", title: "Kenya Certificate of Secondary Education", organisation: "Alliance High School", description: "Student leadership, chess and history club experience." }
+      { date: "2024 - 2027", title: "BSc Computer Science", organisation: "Zetech University", description: "Undergraduate study in computer science, software development and problem-solving." },
+      { date: "January - May 2024", title: "Certificate in Software Development", organisation: "Modcom Institute of Technology", description: "Received practical training in full-stack application development, from system design through implementation." },
+      { date: "2020 - 2023", title: "Kenya Certificate of Secondary Education", organisation: "Alliance High School", description: [
+        "Student leadership",
+        "Competed in chess championships",
+        "Secretary of the history club",
+        "Competed in the 2023 Kenya Science and Engineering Fair."] }
     ],
     certifications: [
       { year: "2024", title: "AWS Cloud knowledge", issuer: "Amazon Web Services" },

@@ -22,6 +22,13 @@ function renderTags(items, modifier = "") {
   return items.map((item) => `<span class="tag ${modifier}">${escapeHtml(item)}</span>`).join("");
 }
 
+function renderDescription(description, className = "") {
+  if (Array.isArray(description)) {
+    return `<ul class="${className} detail-list">${description.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>`;
+  }
+  return `<p class="${className}">${escapeHtml(description)}</p>`;
+}
+
 function renderPageShell(view, eyebrow, title, intro, children) {
   return `
     <section class="view-page view-${view}">
@@ -80,7 +87,7 @@ function renderRecruiter() {
       <p class="card-kicker">${escapeHtml(item.date)}</p>
       <h3>${escapeHtml(item.title)}</h3>
       <p>${escapeHtml(item.organisation)}</p>
-      <p class="muted">${escapeHtml(item.description)}</p>
+      ${renderDescription(item.description, "muted")}
     </article>`).join("");
   const certifications = data.certifications.map((item) => `
     <article class="card compact-card">
