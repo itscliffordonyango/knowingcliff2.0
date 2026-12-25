@@ -1,0 +1,89 @@
+window.PORTFOLIO = {
+  profiles: [
+    { id: "recruiter", number: "01", label: "Recruiter", eyebrow: "Experience & capability", image: "image1.webp" },
+    { id: "developer", number: "02", label: "Fellow Developer", eyebrow: "Projects & engineering", image: "image2.webp" },
+    { id: "personal", number: "03", label: "Behind the Code", eyebrow: "Personality & process", image: "image3.webp" },
+    { id: "adventure", number: "04", label: "Adventure", eyebrow: "Travel & exploration", image: "image4.webp" },
+    { id: "browse", number: "05", label: "Just Browsing", eyebrow: "The complete picture", image: "cover.webp" }
+  ],
+  recruiter: {
+    introduction: "Computer science student and software developer with experience across full-stack development, research, team leadership and applied AI. I’m interested in building reliable systems that solve practical problems.",
+    skills: ["Python", "JavaScript", "TypeScript", "C", "C++", "Assembly", "React", "Flask", "Django", "Node.js", "PostgreSQL", "MongoDB", "Docker", "AWS", "Git", "Linux"],
+    experience: [
+      { date: "2024 - Present", role: "Junior Software Engineer", organisation: "Zetech Tech Hub", description: "Contributing to software and AI work, including student-performance analysis and applied recommendation concepts." },
+      { date: "2024 - Present", role: "Team Lead / Developer", organisation: "Space Scholars", description: "Collaborating with developers on hackathon-based solutions and translating problems into practical technical prototypes." },
+      { date: "2025", role: "Software Developer", organisation: "Skin Oasis SME", description: "Built and maintained web experiences to support client interaction and business sales." },
+      { date: "2024 - Present", role: "Research Assistant", organisation: "iTech Club, Zetech University", description: "Researching machine-learning and IoT applications for healthcare-focused use cases." }
+    ],
+    education: [
+      { date: "2024 - 2028", title: "BSc Computer Science", organisation: "Zetech University", description: "Undergraduate study in computer science, software development and problem-solving." },
+      { date: "January - May 2024", title: "Certificate in Software Development", organisation: "Modcom Institute of Technology", description: "Practical training in full-stack application development." },
+      { date: "2020 - 2023", title: "Kenya Certificate of Secondary Education", organisation: "Alliance High School", description: "Student leadership, chess and history club experience." }
+    ],
+    certifications: [
+      { year: "2024", title: "AWS Cloud knowledge", issuer: "Amazon Web Services" },
+      { year: "2024", title: "Google Cloud learning", issuer: "Google Cloud" },
+      { year: "2023", title: "Fundamentals of Linux Systems", issuer: "Linux Foundation Kenya" },
+      { year: "2024", title: "Software Development", issuer: "Modcom Institute of Technology" }
+    ],
+    featuredProjects: [
+      { type: "Event platform", name: "EventHub", description: "A Flask and JavaScript event-management platform for planning and scheduling.", tags: ["Python", "Flask", "JavaScript"], link: "https://github.com/itscliffordonyango/eventhub_flask" },
+      { type: "Agriculture marketplace", name: "AgriLink", description: "A buyer-and-farmer collaboration concept designed for real-time coordination.", tags: ["JavaScript", "TypeScript"], link: "https://github.com/itscliffordonyango/Agilink-project" },
+      { type: "Systems integration", name: "PlainsView HMS", description: "A hospital-management implementation exploring C and Python integration.", tags: ["C", "Python", "Tkinter"], link: "https://github.com/itscliffordonyango/plainsview" }
+    ]
+  },
+  developer: {
+    introduction: "My engineering interests sit at the intersection of practical software, research and clear systems design. I’m drawn to work that can be understood, maintained and improved.",
+    stack: ["Python", "Flask", "Django", "JavaScript", "TypeScript", "React", "Node.js", "C", "C++", "Assembly", "PostgreSQL", "MongoDB", "Docker", "AWS", "Linux", "Git"],
+    learning: ["AI-assisted application development", "Computer vision", "Secure system design", "Cloud deployment", "Data science workflows"],
+    projects: [
+      { index: "01", status: "Public repository", name: "EventHub", description: "An event-management platform built around scheduling, coordination and a Python/JavaScript stack.", tags: ["Python", "Flask", "JavaScript"], repository: "https://github.com/itscliffordonyango/eventhub_flask" },
+      { index: "02", status: "Public repository", name: "AgriLink", description: "An exploration of a real-time agricultural marketplace for buyers and farmers.", tags: ["JavaScript", "TypeScript"], repository: "https://github.com/itscliffordonyango/Agilink-project" },
+      { index: "03", status: "Public repository", name: "PlainsView HMS", description: "A hospital-management implementation exploring desktop interfaces and C/Python integration.", tags: ["C", "Python", "Tkinter"], repository: "https://github.com/itscliffordonyango/plainsview" },
+      { index: "04", status: "Public repository", name: "Assembly Calculator", description: "A low-level arithmetic calculator demonstrating direct Assembly implementation.", tags: ["Assembly"], repository: "https://github.com/itscliffordonyango/assembly" },
+      { index: "05", status: "GitHub Pages", name: "NASA Space Educator", description: "A public-space education experience built around NASA data and visual storytelling.", tags: ["HTML", "CSS", "JavaScript", "API"], live: "https://itscliffordonyango.github.io/Nasa/" }
+    ]
+  },
+  personal: {
+    introduction: "The person behind the repositories: a curious learner, a night-owl builder and someone who believes good work also needs time away from the screen.",
+    facts: [
+      { title: "Daily rhythm", description: "My routine combines lectures, focused project time, a short walk and a deliberate disconnect from the screen." },
+      { title: "Preferred setup", description: "VS Code, Linux, a terminal-first workflow and a custom backlit keyboard." },
+      { title: "Simple fuel", description: "Coffee and a quiet morning are usually enough to begin serious work." },
+      { title: "Off-screen time", description: "Chess, photography, social activities and exploring Nairobi keep life connected to more than code." }
+    ],
+    lessons: [
+      { number: 1, title: "Verify the small assumptions", description: "One incorrect comparison can hide behind hours of work. Reading the exact value and type usually reveals the problem faster." },
+      { number: 2, title: "Backups are part of the implementation", description: "Database and deployment work becomes much calmer when recovery is tested before it is needed." },
+      { number: 3, title: "Keep secrets outside source control", description: "API keys and credentials belong in private environment configuration, never in a public repository." },
+      { number: 4, title: "Protect the team’s branch", description: "Force-pushing shared history is avoidable; use clear branch rules and safer Git workflows." }
+    ],
+    gallery: [
+      { title: "Coding", cover: "cover.jpg", images: ["coding1.png", "coding1.jpg", "cover.jpg", "coding3.jpg", "coding4.jpg"] },
+      { title: "Photography", cover: "photo-cover.jpg", images: ["photo1.jpg", "photo2.jpg", "photo3.jpg", "photo4.jpg", "photo5.jpg", "photo6.jpg"] },
+      { title: "NASA Hackathon", cover: "nasa11.jpg", images: ["nasa1.jpg", "nasa2.jpg", "nasa3.jpg", "nasa4.jpg", "nasa5.jpg", "nasa6.jpg", "nasa7.jpg", "nasa8.jpg", "nasa9.jpg", "nasa10.jpg", "nasa11.jpg"] },
+      { title: "iTech", cover: "itech1.jpg", images: ["itech1.jpg", "itech2.jpg", "itech3.png", "itech4.png", "itech5.jpg", "itech6.jpg", "itech7.jpg"] },
+      { title: "Social life", cover: "social-cover.jpg", images: ["social0.jpg", "social1.jpg", "social2.jpg", "social3.jpg", "social4.jpg", "social5.jpg", "social6.jpg", "social7.jpg", "social8.jpeg"] },
+      { title: "Everyday moments", cover: "random-cover.jpg", images: ["random1.webp", "random2.jpg", "random3.jpg", "random4.jpg", "random5.jpg", "random6.jpg", "random7.jpg", "random8.jpg", "random9.jpg", "random10.jpg", "random11.jpg"] }
+    ]
+  },
+  adventure: {
+    introduction: "Hiking, hill climbing and travel have taught me to pay attention, move with a team and appreciate unfamiliar places.",
+    destinations: ["Hyrax Hills, Kenya", "Mount Kilimanjaro, Tanzania", "Ngong Hills, Kenya", "Lake Victoria, Kenya", "Rusinga Island, Kenya", "Kampala, Uganda", "Lilongwe, Malawi", "Menengai Crater, Kenya"],
+    highlights: [
+      { location: "Tanzania", title: "Mount Kilimanjaro", description: "A group hike that reinforced team trust and patient progress.", image: "hiking.jpeg" },
+      { location: "Nakuru, Kenya", title: "Hyrax Hills", description: "Exploring the landscape and finishing a treasure-finding challenge.", image: "hyrax.png" },
+      { location: "Kenya", title: "Lake Victoria", description: "Time around the lake learning the pace and culture of the local aquatic environment.", image: "lakevictoria.jpeg" },
+      { location: "Kenya", title: "Rusinga Island", description: "An island escape shaped by lake views and new conversations.", image: "rusinga .jpeg" }
+    ]
+  },
+  browse: {
+    introduction: "This is the short version of the whole portfolio: professional capability, engineering work, personal stories and life outside the keyboard.",
+    cards: [
+      { route: "recruiter", kicker: "Professional", title: "Experience and education", description: "Roles, academic work, technical skills, certifications and selected projects." },
+      { route: "developer", kicker: "Technical", title: "Systems and repositories", description: "Projects, implementation details, learning interests and public code." },
+      { route: "personal", kicker: "Behind the code", title: "The person in the process", description: "Personal facts, honest lessons and moments outside the terminal." },
+      { route: "adventure", kicker: "Beyond the screen", title: "Journeys and field notes", description: "Destinations, outdoor experiences and an evolving collection of stories." }
+    ]
+  }
+};
