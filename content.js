@@ -38,7 +38,7 @@ window.PORTFOLIO = {
       { type: "Agriculture marketplace", name: "AgriLink", description: "A buyer-and-farmer collaboration concept designed for real-time coordination.", tags: ["JavaScript", "TypeScript"], link: "https://github.com/itscliffordonyango/Agilink-project" },
       { type: "Systems integration", name: "PlainsView HMS", description: "A hospital-management implementation exploring C and Python integration.", tags: ["C", "Python", "Tkinter"], link: "https://github.com/itscliffordonyango/plainsview" },
 
-      { type: "Machine Learning & Computer Vision", name: "PitchVision", description: "PitchVision is an AI research project and prototype for the PARC 2026 AI League that investigates how much temporal context lightweight models need to detect soccer events. It turns standard single-camera footage—like smartphone video—into a searchable event timeline for statistical analysis to the teams' coaches, analysts, players, and fans.", tags: ["Machine Learning","Computer vision"], link: "https://github.com/brianodh/pitchvision"}
+      { type: "Machine Learning & Computer Vision", name: "PitchVision", description: "PitchVision is an AI research project and prototype for the 2026 Pan African Robotics Competition (PARC).It is a model that investigates how much temporal context lightweight models need to detect soccer events. It turns standard single-camera footage—like smartphone video—into a searchable event timeline for statistical analysis to the teams' coaches, analysts, players, and fans.", tags: ["Machine Learning","Computer vision"], link: "https://github.com/brianodh/pitchvision"}
     ]
   },
   developer: {
@@ -46,9 +46,9 @@ window.PORTFOLIO = {
     stack: ["Python", "Flask", "Django", "JavaScript", "TypeScript", "React", "Node.js", "C", "C++", "Assembly", "PostgreSQL", "MongoDB", "Docker", "AWS", "Linux", "Git"],
     learning: ["AI-assisted application development", "Computer vision", "Secure system design", "Cloud deployment", "Data science workflows"],
     projects: [
-      { index: "01", status: "Public repository", name: "EventHub", description: "An event-management platform built around scheduling, coordination and a Python/JavaScript stack.", tags: ["Python", "Flask", "JavaScript"], repository: "https://github.com/itscliffordonyango/eventhub_flask" },
+      { index: "01", status: "Public repository", name: "EventHub", description: "A full-stack event-management platform powered by Python and JavaScript, built to eliminate scheduling bottlenecks and keep organizers, vendors, and attendees in sync.", tags: ["Python", "Flask", "JavaScript"], repository: "https://github.com/itscliffordonyango/eventhub_flask" },
       { index: "02", status: "Public repository", name: "AgriLink", description: "An exploration of a real-time agricultural marketplace for buyers and farmers.", tags: ["JavaScript", "TypeScript"], repository: "https://github.com/itscliffordonyango/Agilink-project" },
-      { index: "03", status: "Public repository", name: "PlainsView HMS", description: "A hospital-management implementation exploring desktop interfaces and C/Python integration.", tags: ["C", "Python", "Tkinter"], repository: "https://github.com/itscliffordonyango/plainsview" },
+      { index: "03", status: "Public repository", name: "PlainsView HMS", description: "PlainsView HMS is a local desktop hospital-management demonstration project. It combines a Tkinter graphical interface with a small C command-line backend and text-file storage.", tags: ["C", "Python", "Tkinter"], repository: "https://github.com/itscliffordonyango/plainsview" },
       { index: "04", status: "Public repository", name: "Assembly Calculator", description: "A low-level arithmetic calculator demonstrating direct Assembly implementation.", tags: ["Assembly"], repository: "https://github.com/itscliffordonyango/assembly" },
       { index: "05", status: "GitHub Pages", name: "NASA Space Educator", description: "A public-space education experience built around NASA data and visual storytelling.", tags: ["HTML", "CSS", "JavaScript", "API"], live: "https://itscliffordonyango.github.io/Nasa/" }
     ]
