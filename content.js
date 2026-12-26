@@ -28,15 +28,17 @@ window.PORTFOLIO = {
         "Competed in the 2023 Kenya Science and Engineering Fair."] }
     ],
     certifications: [
-      { year: "2024", title: "AWS Cloud knowledge", issuer: "Amazon Web Services" },
-      { year: "2024", title: "Google Cloud learning", issuer: "Google Cloud" },
+      { year: "2026", title: "Authentication and Authorization for Web Security", issuer: "The Linux Foundations" },
+      { year: "2024", title: "Geo Machine Learning Datathon", issuer: "Miner AI" },
       { year: "2023", title: "Fundamentals of Linux Systems", issuer: "Linux Foundation Kenya" },
       { year: "2024", title: "Software Development", issuer: "Modcom Institute of Technology" }
     ],
     featuredProjects: [
-      { type: "Event platform", name: "EventHub", description: "A Flask and JavaScript event-management platform for planning and scheduling.", tags: ["Python", "Flask", "JavaScript"], link: "https://github.com/itscliffordonyango/eventhub_flask" },
+      { type: "Event platform", name: "EventHub", description: "A Flask and JavaScript event-management platform for planning and scheduling.It is suitable for both event planners and event goers", tags: ["Python", "Flask", "JavaScript"], link: "https://github.com/itscliffordonyango/eventhub_flask" },
       { type: "Agriculture marketplace", name: "AgriLink", description: "A buyer-and-farmer collaboration concept designed for real-time coordination.", tags: ["JavaScript", "TypeScript"], link: "https://github.com/itscliffordonyango/Agilink-project" },
-      { type: "Systems integration", name: "PlainsView HMS", description: "A hospital-management implementation exploring C and Python integration.", tags: ["C", "Python", "Tkinter"], link: "https://github.com/itscliffordonyango/plainsview" }
+      { type: "Systems integration", name: "PlainsView HMS", description: "A hospital-management implementation exploring C and Python integration.", tags: ["C", "Python", "Tkinter"], link: "https://github.com/itscliffordonyango/plainsview" },
+
+      { type: "Machine Learning & Computer Vision", name: "PitchVision", description: "PitchVision is an AI research project and prototype for the PARC 2026 AI League that investigates how much temporal context lightweight models need to detect soccer events. It turns standard single-camera footage—like smartphone video—into a searchable event timeline for statistical analysis to the teams' coaches, analysts, players, and fans.", tags: ["Machine Learning","Computer vision"], link: "https://github.com/brianodh/pitchvision"}
     ]
   },
   developer: {
