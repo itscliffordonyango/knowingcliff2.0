@@ -222,7 +222,7 @@ function renderAdventure() {
     </section>
     <section class="cta-panel adventure-cta">
       <div><p class="eyebrow">Next chapter</p><h2>There are more stories to be found outside.</h2></div>
-      <a class="button button-light" href="mailto:cliffordonyangog@gmail.com">Plan something</a>
+      <a class="button button-light" href="mailto:cliffordonyangog@gmail.com">Planning something? Involve me🫠</a>
     </section>`);
 }
 

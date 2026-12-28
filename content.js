@@ -57,7 +57,7 @@ window.PORTFOLIO = {
     introduction: "The person behind the repositories: a curious learner, a night-owl builder and someone who believes good work also needs time away from the screen.",
     facts: [
       { title: "Daily rhythm", description: "My routine combines lectures, focused project time, a short walk and a deliberate disconnect from the screen." },
-      { title: "Preferred setup", description: "VS Code, Linux, a terminal-first workflow and a custom backlit keyboard." },
+      { title: "Preferred setup", description: "My daily development environment runs on Linux with a terminal-first workflow and VS Code—built for speed, automation, and staying close to the metal." },
       { title: "Simple fuel", description: "Coffee and a quiet morning are usually enough to begin serious work." },
       { title: "Off-screen time", description: "Chess, photography, social activities and exploring Nairobi keep life connected to more than code." }
     ],
@@ -77,13 +77,16 @@ window.PORTFOLIO = {
     ]
   },
   adventure: {
-    introduction: "Hiking, hill climbing and travel have taught me to pay attention, move with a team and appreciate unfamiliar places.",
-    destinations: ["Hyrax Hills, Kenya", "Mount Kilimanjaro, Tanzania", "Ngong Hills, Kenya", "Lake Victoria, Kenya", "Rusinga Island, Kenya", "Kampala, Uganda", "Lilongwe, Malawi", "Menengai Crater, Kenya"],
+    introduction: "Outside of writing code, I love spending time outdoors; hiking, hill climbing, and traveling have taught me to stay observant, move in sync with a team, and embrace unfamiliar terrain. That same curiosity and competitive drive carry over into how I spend my weekends: whether I’m collaborating under pressure at hackathons, networking at tech events, strategizing at chess competitions, or cheering on a local rugby match. Above all, I value staying grounded through regular hangouts with family and friends, which keep me energized and remind me why building human-centered technology matters.",
+    destinations: ["Hyrax Hills, Kenya", "Mount Kilimanjaro, Tanzania", "Ngong Hills, Kenya", "Lake Victoria, Kenya", "Rusinga Island, Kenya", "Kampala, Uganda", "Menengai Crater, Kenya"],
     highlights: [
       { location: "Tanzania", title: "Mount Kilimanjaro", description: "A group hike that reinforced team trust and patient progress.", image: "hiking.jpeg" },
       { location: "Nakuru, Kenya", title: "Hyrax Hills", description: "Exploring the landscape and finishing a treasure-finding challenge.", image: "hyrax.png" },
       { location: "Kenya", title: "Lake Victoria", description: "Time around the lake learning the pace and culture of the local aquatic environment.", image: "lakevictoria.jpeg" },
-      { location: "Kenya", title: "Rusinga Island", description: "An island escape shaped by lake views and new conversations.", image: "rusinga .jpeg" }
+      { location: "Kenya", title: "Rusinga Island", description: "An island escape shaped by lake views and new conversations.", image: "rusinga .jpeg" },
+      { location: "Kenya", title: "Ngong Hills", description: "This hike required me to test my exercising skills while taking in the  fresh air of the prestegious Kajiado County. What a chance to reflect and enjoy the small gifts life brings ", image: "ngong.jpeg" },
+      { location: "Kenya", title: "Menengai Crater", description: "A hike that combined exercise, fresh air and a chance to reflect..", image: "menengai.jpeg" },
+      { location: "Mombasa", title: "Forodhani Resort", description: "A city visit that combined sightseeing, local cuisine and cultural exploration.", image: "kampala.jpeg" },
     ]
   },
   browse: {
